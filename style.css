@@ -1,0 +1,53 @@
+*{
+  font-family:sans-serif;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  width:60%;
+  margin-left:auto;
+  margin-right:auto;
+  
+}
+h1{
+  display: flex;
+  allign-items: center;
+  justify-content: center;
+  
+  
+}
+[type="checkbox"]{
+  display:none;
+}
+[for="moviemember"]{
+  width:100px;
+  height:100px;
+  background-image: url("https://w7.pngwing.com/pngs/764/212/png-transparent-luigi-s-mansion-2-new-super-mario-bros-2-luigi-super-smash-bros-for-nintendo-3ds-and-wii-u-hand-nintendo.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position:relative;
+  
+}
+[type="checkbox"]:checked + [for="moviemember"]{
+  background-image: url("https://w7.pngwing.com/pngs/279/490/png-transparent-luigi-character-new-super-mario-bros-2-new-super-luigi-u-new-super-mario-bros-2-un-mario-wiki-super-mario-bros-hand-nintendo.png");
+}
+[type="checkbox"]:checked + [for="moviemember"]:after{
+  position:absolute;
+  content:'✅ You ARE a Member! ✅';
+  width:20rem;
+  left:110px;
+  font-size:20px;
+}
+[type="checkbox"]:not(:checked) + [for="moviemember"]:after{
+  position:absolute;
+  content:'Are you a MovieFree Member? Click the "Luigi" if yes!';
+  width:20rem;
+  left:110px;
+  font-size:20px;
+}
+button{
+  height: 50px;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuD16F1QDWvKCa0YNlmSFkrnT-FdZy58NCbg&s");
+  background-size: 100% 100%;
+}
